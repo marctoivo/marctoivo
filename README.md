@@ -1,6 +1,6 @@
 # Hey, I'm Marc 👋
 
-**Senior Full-Stack Developer** and founder of [BestDid](https://bestdid.com) — a digital products company building tools for WordPress.
+**Senior Full-Stack Developer** and founder of [BestDid](https://bestdid.com) — a digital products company building apps and systems for businesses.
 
 ## What I Build
 
@@ -32,12 +32,15 @@ PHP  •  JavaScript  •  Python  •  MySQL  •  WordPress  •  REST APIs  �
 - Building and shipping WordPress security & productivity plugins
 - Real estate investment platform ([toivoo.com](https://toivoo.com))
 - Performance optimization and server-side security
+- Generative Optimization Engine ([bdgeotracker.com](https://bdgeotracker.com))
 
 ## Get in Touch
 
 - 🌐 [getbdshield.com](https://getbdshield.com)
+- 🌐 [bdgeotracker.com](https://bdgeotracker.com)
+- 🌐 [bestdid.com](https://bestdid.com)
 - 💼 [Fiverr](https://www.fiverr.com/marcwill011)
-- 📧 contact@bestdid.com
+- 📧 hello@bestdid.com
 
 ---
 
